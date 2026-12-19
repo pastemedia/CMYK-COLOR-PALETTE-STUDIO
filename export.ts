@@ -21,8 +21,7 @@ export async function download(p: Palette, format: string) {
         .text("RGB   " + rgb(c).join("  /  ") + "     " + hex(c), 75, y + 25);
     });
     doc.text("FOGRA39L Coated   /   Screen values are simulations", 18, 286);
-    doc.save(name + ".pdf");
-    return;
+    blob = doc.output("blob");
   } else if (format === "csv") {
     blob = new Blob([
       [
@@ -75,6 +74,23 @@ export async function download(p: Palette, format: string) {
     blob = await new Promise<Blob>((resolve) =>
       canvas.toBlob((b) => resolve(b!)),
     );
+  }
+  const android = (
+    window as Window & {
+      ChromaFiles?: { save: (name: string, data: string) => void };
+    }
+  ).ChromaFiles;
+  if (android) {
+    const reader = new FileReader();
+    await new Promise<void>((resolve, reject) => {
+      reader.onload = () => {
+        android.save(name + "." + format, String(reader.result).split(",")[1]);
+        resolve();
+      };
+      reader.onerror = () => reject(reader.error);
+      reader.readAsDataURL(blob);
+    });
+    return;
   }
   const a = document.createElement("a");
   a.href = URL.createObjectURL(blob);

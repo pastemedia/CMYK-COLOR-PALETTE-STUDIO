@@ -1,0 +1,8 @@
+assets/
+classes/
+*.dex
+*.apk
+*.syso
+res.zip
+*.p12
+*.jks
