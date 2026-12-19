@@ -2,7 +2,7 @@
 
 Explore 10,000 CMYK palettes across ten live print layouts. Edit six color roles, compare combinations, save favorites and export PDF, PNG, ASE or CSV.
 
-[Windows x64 EXE](https://github.com/pastemedia/CMYK-COLOR-PALETTE-STUDIO/releases/download/v1.0.0/Chroma.exe) · [Android APK](https://github.com/pastemedia/CMYK-COLOR-PALETTE-STUDIO/releases/download/v1.0.0/Chroma.apk) · [Release notes and checksums](https://github.com/pastemedia/CMYK-COLOR-PALETTE-STUDIO/releases/tag/v1.0.0)
+[Windows x64 EXE](https://github.com/pastemedia/CMYK-COLOR-PALETTE-STUDIO/raw/refs/heads/main/releases/v1.0.0/Chroma.exe) · [Android APK](https://github.com/pastemedia/CMYK-COLOR-PALETTE-STUDIO/raw/refs/heads/main/releases/v1.0.0/Chroma.apk) · [Release notes and checksums](https://github.com/pastemedia/CMYK-COLOR-PALETTE-STUDIO/tree/main/releases/v1.0.0)
 
 Windows requires Microsoft Edge WebView2. The EXE is unsigned. Android requires version 8.0 or later and a current Android System WebView.
 
